@@ -1,1 +1,22 @@
-Hello, My name is Adham. My surname is Poladzadeh.
+💼 Professional Bio
+
+I’m Adham Poladzadeh, a Computer Engineering student at the National Aviation Academy, specializing in backend development.
+I have hands-on experience in building scalable applications using C#, ASP.NET Core, SQL, and ADO.NET, with a strong focus on clean architecture (Repositories, Services, DTOs, AutoMapper, and Unit Testing).
+
+My projects include:
+
+A Rent-a-Car system with multiple controllers and transactional handling.
+
+A social media backend supporting stories, follows, likes, reposts, and sharing.
+
+Student and course management systems in SQL, WinForms, and ASP.NET Core.
+
+I enjoy working on database design, API development, and performance optimization, and I’m constantly improving my skills in Git, async programming, and testing methodologies.
+
+🌍 Personal Note
+
+Passionate about technology, problem-solving, and continuous learning.
+
+Interested in self-improvement, productivity, and focus techniques.
+
+Love for music and keeping a creative mindset while coding.
